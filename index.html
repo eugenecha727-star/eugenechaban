@@ -1,704 +1,125 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SG9B71SVDW"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-SG9B71SVDW');
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-SG9B71SVDW');
 </script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free 7-Day Abs Plan — Eugene Chaban</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free 7-Day Desk Body Reset | Eugene Chaban</title>
+<meta name="description" content="Sit all day? A free 7-day plan to loosen your back and hips. About 7 minutes a day, at home, no equipment.">
+<meta property="og:title" content="Free 7-Day Desk Body Reset">
+<meta property="og:description" content="Sit all day? Loosen your back and hips in about 7 minutes a day.">
+<meta property="og:image" content="https://eugenecha727-star.github.io/eugenechaban/cover.jpg">
 <style>
-:root {
-  --black: #0a0a0a;
-  --white: #f5f3ee;
-  --orange: #E8593C;
-  --orange-dark: #c4432a;
-  --yellow: #F5C842;
-  --gray: #1a1a1a;
-  --gray-mid: #2a2a2a;
-  --text-muted: #888;
-}
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-  background: var(--black);
-  color: var(--white);
-  font-family: 'DM Sans', sans-serif;
-  font-weight: 300;
-  line-height: 1.6;
-  overflow-x: hidden;
-}
-
-/* NAV */
-nav {
-  padding: 20px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  z-index: 100;
-  background: rgba(10,10,10,0.9);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-}
-.nav-logo {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 22px;
-  letter-spacing: .1em;
-  color: var(--white);
-}
-.nav-cta {
-  background: var(--orange);
-  color: #fff;
-  padding: 8px 20px;
-  border-radius: 4px;
-  font-size: 13px;
-  font-weight: 500;
-  text-decoration: none;
-  transition: background .2s;
-}
-.nav-cta:hover { background: var(--orange-dark); }
-
-/* HERO */
-.hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  padding: 120px 40px 80px;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero-bg {
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse 60% 50% at 70% 50%, rgba(232,89,60,0.12) 0%, transparent 70%),
-    radial-gradient(ellipse 40% 60% at 30% 80%, rgba(245,200,66,0.06) 0%, transparent 60%);
-}
-
-.hero-grid {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
-  background-size: 60px 60px;
-}
-
-.hero-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  width: 100%;
-  display: grid;
-  grid-template-columns: 1fr 420px;
-  gap: 80px;
-  align-items: center;
-  position: relative;
-  z-index: 1;
-}
-
-.hero-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(232,89,60,0.15);
-  border: 1px solid rgba(232,89,60,0.3);
-  padding: 6px 14px;
-  border-radius: 100px;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--orange);
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  margin-bottom: 24px;
-}
-.hero-tag-dot {
-  width: 6px; height: 6px;
-  border-radius: 50%;
-  background: var(--orange);
-  animation: pulse 2s infinite;
-}
-@keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: .5; transform: scale(.8); }
-}
-
-.hero-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(56px, 8vw, 96px);
-  line-height: .95;
-  letter-spacing: .02em;
-  margin-bottom: 8px;
-}
-.hero-title span { color: var(--orange); }
-.hero-title em {
-  font-style: normal;
-  color: var(--yellow);
-  -webkit-text-stroke: 1px var(--yellow);
-  color: transparent;
-}
-
-.hero-sub {
-  font-size: 17px;
-  color: rgba(245,243,238,0.6);
-  max-width: 480px;
-  margin-bottom: 32px;
-  line-height: 1.7;
-}
-.hero-sub strong { color: var(--white); font-weight: 500; }
-
-.hero-stats {
-  display: flex;
-  gap: 32px;
-  margin-bottom: 40px;
-}
-.stat { }
-.stat-num {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 32px;
-  color: var(--white);
-  letter-spacing: .05em;
-}
-.stat-label {
-  font-size: 11px;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: .08em;
-}
-
-/* FORM CARD */
-.form-card {
-  background: var(--gray);
-  border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 16px;
-  padding: 36px;
-  position: relative;
-  overflow: hidden;
-}
-.form-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--orange), var(--yellow));
-}
-
-.form-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 28px;
-  letter-spacing: .05em;
-  margin-bottom: 4px;
-}
-.form-subtitle {
-  font-size: 13px;
-  color: var(--text-muted);
-  margin-bottom: 24px;
-}
-
-.form-group { margin-bottom: 14px; }
-.form-group label {
-  display: block;
-  font-size: 11px;
-  font-weight: 500;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: .08em;
-  margin-bottom: 6px;
-}
-.form-group input,
-.form-group select {
-  width: 100%;
-  padding: 12px 16px;
-  background: rgba(255,255,255,0.05);
-  border: 1px solid rgba(255,255,255,0.1);
-  border-radius: 8px;
-  color: var(--white);
-  font-family: 'DM Sans', sans-serif;
-  font-size: 14px;
-  outline: none;
-  transition: border-color .2s, background .2s;
-  -webkit-appearance: none;
-}
-.form-group select option { background: #1a1a1a; color: var(--white); }
-.form-group input:focus,
-.form-group select:focus {
-  border-color: var(--orange);
-  background: rgba(232,89,60,0.06);
-}
-.form-group input:: { color: rgba(255,255,255,0.25); }
-
-.submit-btn {
-  width: 100%;
-  padding: 15px;
-  background: var(--orange);
-  color: #fff;
-  border: none;
-  border-radius: 8px;
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 18px;
-  letter-spacing: .08em;
-  cursor: pointer;
-  transition: background .2s, transform .1s;
-  margin-top: 8px;
-}
-.submit-btn:hover { background: var(--orange-dark); }
-.submit-btn:active { transform: scale(.98); }
-
-.form-note {
-  text-align: center;
-  font-size: 11px;
-  color: var(--text-muted);
-  margin-top: 12px;
-}
-.form-note a { color: var(--orange); text-decoration: none; }
-
-.success-msg {
-  display: none;
-  text-align: center;
-  padding: 20px 0;
-}
-.success-icon {
-  width: 56px; height: 56px;
-  background: rgba(232,89,60,0.15);
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  margin: 0 auto 16px;
-  font-size: 24px;
-}
-.success-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 26px;
-  letter-spacing: .05em;
-  margin-bottom: 8px;
-}
-.success-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 20px; }
-.success-link {
-  display: inline-block;
-  background: var(--orange);
-  color: #fff;
-  padding: 12px 28px;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: 500;
-  text-decoration: none;
-  transition: background .2s;
-}
-.success-link:hover { background: var(--orange-dark); }
-
-/* WHAT YOU GET */
-.section {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 80px 40px;
-}
-
-.section-label {
-  font-size: 11px;
-  font-weight: 500;
-  color: var(--orange);
-  text-transform: uppercase;
-  letter-spacing: .12em;
-  margin-bottom: 12px;
-}
-.section-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(36px, 5vw, 56px);
-  letter-spacing: .03em;
-  margin-bottom: 48px;
-}
-
-.days-grid {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 10px;
-}
-.day-card {
-  background: var(--gray);
-  border: 1px solid rgba(255,255,255,0.06);
-  border-radius: 12px;
-  padding: 20px 14px;
-  transition: border-color .2s, transform .2s;
-  cursor: default;
-}
-.day-card:hover {
-  border-color: rgba(232,89,60,0.4);
-  transform: translateY(-4px);
-}
-.day-num {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 36px;
-  color: rgba(255,255,255,0.1);
-  line-height: 1;
-  margin-bottom: 8px;
-}
-.day-name {
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--white);
-  margin-bottom: 4px;
-}
-.day-desc { font-size: 11px; color: var(--text-muted); line-height: 1.5; }
-.day-card.featured { border-color: rgba(232,89,60,0.5); background: rgba(232,89,60,0.08); }
-.day-card.featured .day-num { color: var(--orange); }
-
-/* INCLUDES */
-.includes-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-}
-.include-item {
-  background: var(--gray);
-  border: 1px solid rgba(255,255,255,0.06);
-  border-radius: 12px;
-  padding: 24px;
-}
-.include-icon { font-size: 28px; margin-bottom: 12px; }
-.include-title { font-size: 14px; font-weight: 500; margin-bottom: 6px; }
-.include-desc { font-size: 12px; color: var(--text-muted); line-height: 1.6; }
-
-/* CTA BOTTOM */
-.cta-section {
-  background: var(--gray);
-  border-top: 1px solid rgba(255,255,255,0.06);
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-}
-.cta-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 80px 40px;
-  display: grid;
-  grid-template-columns: 1fr 420px;
-  gap: 80px;
-  align-items: center;
-}
-.cta-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(40px, 5vw, 64px);
-  letter-spacing: .03em;
-  line-height: 1;
-  margin-bottom: 16px;
-}
-.cta-title span { color: var(--orange); }
-.cta-sub { font-size: 16px; color: rgba(245,243,238,0.55); max-width: 420px; }
-
-/* FOOTER */
-footer {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 32px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 12px;
-  color: var(--text-muted);
-}
-footer a { color: var(--text-muted); text-decoration: none; }
-footer a:hover { color: var(--orange); }
-.footer-links { display: flex; gap: 24px; }
-
-/* DIVIDER */
-.divider {
-  border: none;
-  border-top: 1px solid rgba(255,255,255,0.06);
-}
-
-/* ANIMATIONS */
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(24px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.fade-up { animation: fadeUp .6s ease forwards; }
-.fade-up-2 { animation: fadeUp .6s ease .15s forwards; opacity: 0; }
-.fade-up-3 { animation: fadeUp .6s ease .3s forwards; opacity: 0; }
-.fade-up-4 { animation: fadeUp .6s ease .45s forwards; opacity: 0; }
-
-@media (max-width: 768px) {
-  nav { padding: 16px 20px; }
-  .hero { padding: 100px 20px 60px; }
-  .hero-inner { grid-template-columns: 1fr; gap: 48px; }
-  .days-grid { grid-template-columns: repeat(2, 1fr); }
-  .includes-grid { grid-template-columns: repeat(2, 1fr); }
-  .cta-inner { grid-template-columns: 1fr; gap: 40px; }
-  .section { padding: 60px 20px; }
-  footer { flex-direction: column; gap: 16px; text-align: center; }
-  .hero-stats { gap: 20px; }
-}
+:root{--ink:#17312f;--deep:#17403d;--paper:#fbfaf6;--soft:#eaeee4;--mut:#4a5f5c;--sun:#f2b84b;--clay:#b84a24;--line:#d5dacd}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{font-family:"Avenir Next",Avenir,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+header{background:var(--deep);color:#fff;padding:22px 0 72px}
+.name{font-weight:600;display:block;margin-bottom:52px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+h1{font-size:clamp(38px,5.6vw,62px);line-height:1.05;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+.sub{font-size:20px;color:#cfe0dc;margin:20px 0 28px;max-width:30em}
+form{display:grid;gap:12px;max-width:440px}label{font-size:15px;font-weight:600;display:grid;gap:5px}
+input,select,textarea{font:inherit;font-weight:400;padding:13px 14px;border:1px solid #9fb0aa;border-radius:8px;background:#fff;color:var(--ink);width:100%}
+button,.btn{font:inherit;font-weight:700;font-size:18px;padding:15px 22px;border:0;border-radius:8px;background:var(--sun);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+button:hover,.btn:hover{background:#ffcb66}button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}header :focus-visible{outline-color:#fff}
+.note{font-size:14px;margin-top:12px;color:#cfe0dc;max-width:440px}.light .note{color:var(--mut)}
+.err{font-size:15px;font-weight:600}.pages{position:relative;padding:0 0 34px 0}
+.pages img{display:block;width:72%;height:auto;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.pages img:first-child{border:1px solid #3a625e}.pages img+img{position:absolute;right:0;top:44px;width:62%}
+section{padding:72px 0}h2{font-size:clamp(28px,3.6vw,40px);line-height:1.12;margin-bottom:14px;text-wrap:balance}
+.lead{color:var(--mut);max-width:36em;margin-bottom:28px}
+.days{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.days li{border-top:1px solid var(--line);padding:15px 0;display:flex;gap:18px}.days b{color:var(--clay);white-space:nowrap;min-width:52px}
+.test{background:var(--soft)}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;align-items:start}
+ul.p{padding-left:20px;display:grid;gap:10px}.small{font-size:15px;color:var(--mut)}
+[hidden]{display:none!important}.hp{position:absolute;left:-9999px}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:15px;color:var(--mut)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}a{color:var(--clay)}
+@media(max-width:780px){header{padding-bottom:52px}.name{margin-bottom:32px}.hero,.two,.days{grid-template-columns:minmax(0,1fr)}.hero,.two{gap:40px}section{padding:52px 0}.pages{max-width:340px}form button{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
-<nav>
-  <div class="nav-logo">Eugene Chaban</div>
-  <a href="#get-plan" class="nav-cta">Get Free Plan</a>
-</nav>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-inner">
-    <div class="fade-up">
-      <div class="hero-tag">
-        <span class="hero-tag-dot"></span>
-        Free Abs Program
-      </div>
-      <h1 class="hero-title">
-        Stop<br>
-        Guessing.<br>
-        <em>Just</em><br>
-        <span>Start.</span>
-      </h1>
-      <p class="hero-sub">
-        <strong>Zero equipment.</strong> Zero confusion.<br>
-        Get the exact abs plan men 25+ use to finally see results — delivered straight to your inbox.
-      </p>
-      <div class="hero-stats">
-        <div class="stat">
-          <div class="stat-num">4.5K</div>
-          <div class="stat-label">Subscribers</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">600+</div>
-          <div class="stat-label">Shorts</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">100%</div>
-          <div class="stat-label">Free</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">0</div>
-          <div class="stat-label">Equipment</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- FORM -->
-    <div id="get-plan" class="form-card fade-up-2">
-      <div id="form-content">
-        <div class="form-title">Get the Free Plan</div>
-        <div class="form-subtitle">Delivered to your inbox in seconds</div>
-        <form id="signup-form" action="https://formspree.io/f/xbdzwbqq" method="POST">
-          <div class="form-group">
-            <label>Your name</label>
-            <input type="text" name="name" ="John" required>
-          </div>
-          <div class="form-group">
-            <label>Country</label>
-            <select name="country" required>
-              <option value="" disabled selected>Select...</option>
-              <option>🇺🇸 United States</option>
-              <option>🇵🇱 Poland</option>
-              <option>🇬🇧 United Kingdom</option>
-              <option>🇩🇪 Germany</option>
-              <option>🇨🇦 Canada</option>
-              <option>🇦🇺 Australia</option>
-              <option>🇮🇳 India</option>
-              <option>🇮🇩 Indonesia</option>
-              <option>🇫🇷 France</option>
-              <option>🇳🇱 Netherlands</option>
-              <option>🇸🇪 Sweden</option>
-              <option>🇳🇴 Norway</option>
-              <option>🇺🇦 Ukraine</option>
-              <option>🌍 Other</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label>Email address *</label>
-            <input type="email" name="email" ="john@example.com" required>
-          </div>
-          
-          <input type="hidden" name="_subject" value="New 7-Day Abs Plan signup!">
-          <button type="submit" class="submit-btn">Send Me the Free Plan →</button>
-        </form>
-        <p class="form-note">Free · No spam · Unsubscribe anytime</p>
-      </div>
-      <div class="success-msg" id="success-msg">
-        <div class="success-icon" style="font-size:28px">✓</div>
-        <div class="success-title">You're In!</div>
-        <div class="success-sub">Check your inbox — your free abs plan is on its way. Check spam if you don't see it in 2 minutes.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- 7 DAYS -->
-<section class="section">
-  <div class="section-label">What You Get</div>
-  <div class="section-title">Inside the Free Plan</div>
-  <div class="includes-grid" style="grid-template-columns: repeat(3, 1fr)">
-    <div class="include-item">
-      <div class="include-icon">🎯</div>
-      <div class="include-title">Targeted Ab Workouts</div>
-      <div class="include-desc">Upper abs, lower abs, obliques — every part of your core hit with precision. No random exercises.</div>
-    </div>
-    <div class="include-item">
-      <div class="include-icon">⏱</div>
-      <div class="include-title">5–12 Min Per Session</div>
-      <div class="include-desc">Designed for busy men. Short, intense, effective. Do it before work, during lunch, or before bed.</div>
-    </div>
-    <div class="include-item">
-      <div class="include-icon">🏠</div>
-      <div class="include-title">Zero Equipment</div>
-      <div class="include-desc">Your living room is your gym. No weights, no machines, no gym membership needed.</div>
-    </div>
-    <div class="include-item">
-      <div class="include-icon">📋</div>
-      <div class="include-title">PDF Workout Plan</div>
-      <div class="include-desc">Clear daily structure with exact exercises, sets, reps and rest periods. Print it or use on your phone.</div>
-    </div>
-    <div class="include-item">
-      <div class="include-icon">✅</div>
-      <div class="include-title">Progress Tracker</div>
-      <div class="include-desc">Built-in checklist so you can track what you've done and see your consistency grow.</div>
-    </div>
-    <div class="include-item">
-      <div class="include-icon">🔥</div>
-      <div class="include-title">Real Results</div>
-      <div class="include-desc">Tested by men 25+ who had zero time and zero motivation. Simple enough to actually stick to.</div>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- INCLUDES -->
-<section class="section">
-  <div class="section-label">Included</div>
-  <div class="section-title">Everything You Need</div>
-  <div class="includes-grid">
-    <div class="include-item">
-      <div class="include-icon">📋</div>
-      <div class="include-title">Free Abs Plan PDF</div>
-      <div class="include-desc">Daily workout sheets with exact exercises, sets, reps and rest periods.</div>
-    </div>
-    <div class="include-item">
-      <div class="include-icon">🎯</div>
-      <div class="include-title">Exercise Descriptions</div>
-      <div class="include-desc">Every move explained simply. No gym experience required.</div>
-    </div>
-    <div class="include-item">
-      <div class="include-icon">⏱</div>
-      <div class="include-title">5–12 Min Daily</div>
-      <div class="include-desc">Designed for busy men. No commute, no equipment, no excuses.</div>
-    </div>
-    <div class="include-item">
-      <div class="include-icon">📈</div>
-      <div class="include-title">Progress Tracker</div>
-      <div class="include-desc">Built-in check-in system to see real changes across 7 days.</div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA BOTTOM -->
-<div class="cta-section">
-  <div class="cta-inner">
-    <div>
-      <div class="cta-title">Start Today.<br><span>It's Free.</div>
-      <p class="cta-sub">Get the free plan. No equipment, no gym, no more "I'll start Monday."</p>
-    </div>
-    <div class="form-card">
-      <div id="form-content-2">
-        <div class="form-title">Get the Free Plan</div>
-        <div class="form-subtitle">Delivered to your inbox in seconds</div>
-        <form id="signup-form-2" action="https://formspree.io/f/xbdzwbqq" method="POST">
-          <div class="form-group">
-            <label>Your name</label>
-            <input type="text" name="name" ="John" required>
-          </div>
-          <div class="form-group">
-            <label>Email address *</label>
-            <input type="email" name="email" ="john@example.com" required>
-          </div>
-          <input type="hidden" name="_subject" value="New 7-Day Abs Plan signup!">
-          <button type="submit" class="submit-btn">Send Me the Free Plan →</button>
-        </form>
-        <p class="form-note">Free · No spam · Unsubscribe anytime</p>
-      </div>
-      <div class="success-msg" id="success-msg-2">
-        <div class="success-icon" style="font-size:28px">✓</div>
-        <div class="success-title">You're In!</div>
-        <div class="success-sub">Check your inbox — your free abs plan is on its way.</div>
-      </div>
-    </div>
-  </div>
+<header><div class="w">
+<span class="name">Eugene Chaban</span>
+<div class="hero">
+<div>
+<h1>Sit all day? Loosen your back and hips in 7 days.</h1>
+<p class="sub">A free plan you do at home. About 7 minutes a day, no equipment.</p>
+<div id="get-plan">
+<form data-form="guide" action="https://formspree.io/f/xbdzwbqq" method="POST">
+<label>First name<input name="name" autocomplete="given-name" required></label>
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="_subject" value="New signup: 7-Day Desk Body Reset">
+<button>Get the free plan</button><p class="err" role="alert" hidden></p>
+</form>
+<p class="note">The plan opens right away. I may also email you about training. You can opt out at any time.</p>
 </div>
+<div id="done-guide" tabindex="-1" hidden>
+<h2>Your plan is ready.</h2>
+<p class="sub">Start with the 2-minute test on page 3.</p>
+<a class="btn" href="7-day-desk-body-reset.pdf" target="_blank" rel="noopener">Open the plan (PDF)</a>
+</div>
+</div>
+<div class="pages"><img src="cover.jpg" width="559" height="793" alt="Cover of the 7-Day Desk Body Reset"><img src="day1.jpg" width="558" height="793" alt="Day 1 page with six lower back exercises"></div>
+</div></div></header>
 
-<footer>
-  <span>© 2026 Eugene Chaban · Built for men 25+ who are done guessing.</span>
-  <div class="footer-links">
-    <a href="https://www.youtube.com/channel/UCzs9yZw39aILPHpusR6WgYw" target="_blank">YouTube</a>
-    
-  </div>
-</footer>
+<main>
+<section><div class="w">
+<h2>One area a day</h2>
+<p class="lead">Slow, simple moves for a body that spends too much time in a chair. Easier options are included.</p>
+<ul class="days">
+<li><b>Day 1</b>Loosen your lower back</li><li><b>Day 2</b>Open your hips</li>
+<li><b>Day 3</b>Free your neck and shoulders</li><li><b>Day 4</b>Build a stronger back</li>
+<li><b>Day 5</b>Get your squat back</li><li><b>Day 6</b>Reset before bed</li>
+<li><b>Day 7</b>Full reset, then test yourself</li>
+</ul></div></section>
 
+<section class="test"><div class="w two">
+<div><h2>See what changed</h2><p>You take the same 2-minute test on day 1 and day 7, so you compare numbers instead of guessing.</p></div>
+<ul class="p"><li>How stiff you feel in the evening</li><li>How much energy you have after work</li><li>How far you reach toward your toes</li><li>How long you can hold a comfortable squat</li></ul>
+</div></section>
+
+<section><div class="w two">
+<div><h2>Who made this</h2><p>I'm Eugene. I'm over 30, I work at a desk and I train regularly. I've been making home workouts on YouTube since 2023, with about 750 videos so far.</p><p style="margin-top:12px"><a href="https://www.youtube.com/@Eugene_Ch" target="_blank" rel="noopener">Watch the channel</a></p></div>
+<div><p class="small"><strong>Before you start.</strong> This is general exercise, not medical treatment. If you have an injury, strong pain, numbness or tingling, talk to a doctor first.</p></div>
+</div></section>
+
+<section class="test light" id="next"><div class="w two">
+<div><h2>Finished the 7 days?</h2><p>The 30-Day Desk Body Reset is the next step, and I do it with you.</p>
+<ul class="p" style="margin-top:16px"><li>A plan built around your test results</li><li>10 minutes a day, at home</li><li>You send me videos, I check your form</li><li>We test again on days 14 and 30</li></ul></div>
+<div><form data-form="next" action="https://formspree.io/f/xbdzwbqq" method="POST">
+<label>First name<input name="name" autocomplete="given-name" required></label>
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<label>What feels worst after a day of sitting?<select name="area"><option>Back</option><option>Hips</option><option>Neck and shoulders</option><option>Something else</option></select></label>
+<label>Your day 1 and day 7 numbers (optional)<textarea name="numbers" rows="3"></textarea></label>
+<input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="_subject" value="APPLICATION: 30-Day Desk Body Reset">
+<button>Apply for the 30-day reset</button><p class="err" role="alert" hidden></p>
+</form><p class="note">No payment now. I'll email you the details and the price.</p>
+<div id="done-next" tabindex="-1" hidden><h2>Got it, thank you.</h2><p>I'll read your answers and email you.</p></div></div>
+</div></section>
+</main>
+<footer><div class="w"><span>© 2026 Eugene Chaban</span><a href="#get-plan">Get the free plan</a></div></footer>
 <script>
-const TG_BOT_TOKEN = '8416449711:AAHHqXgkvD7yu24UW1-9IkqiQFCrXmaxRiU';
-const TG_CHAT_ID = '354126536';
-
-async function sendTelegramNotification(name, email, country) {
-  const text = `🔥 Новый лид!\n\n👤 Имя: ${name}\n📧 Email: ${email}\n🌍 Страна: ${country}\n\n📊 Источник: 7-Day Abs Plan сайт`;
-  try {
-    await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ chat_id: TG_CHAT_ID, text, parse_mode: 'HTML' })
-    });
-  } catch(e) { console.log('TG error:', e); }
-}
-
-function handleForm(formId, contentId, successId) {
-  const form = document.getElementById(formId);
-  if (!form) return;
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const btn = form.querySelector('.submit-btn');
-    btn.textContent = 'Sending...';
-    btn.disabled = true;
-    const name = form.querySelector('[name="name"]')?.value || 'Unknown';
-    const email = form.querySelector('[name="email"]')?.value || 'Unknown';
-    const country = form.querySelector('[name="country"]')?.value || 'Unknown';
-    try {
-      const res = await fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'Accept': 'application/json' }
-      });
-      if (res.ok) {
-        document.getElementById(contentId).style.display = 'none';
-        document.getElementById(successId).style.display = 'block';
-        sendTelegramNotification(name, email, country);
-      } else {
-        btn.textContent = 'Try again';
-        btn.disabled = false;
-      }
-    } catch {
-      btn.textContent = 'Try again';
-      btn.disabled = false;
-    }
-  });
-}
-
-handleForm('signup-form', 'form-content', 'success-msg');
-handleForm('signup-form-2', 'form-content-2', 'success-msg-2');
-
-// Check success redirect
-if (window.location.search.includes('success')) {
-  document.getElementById('form-content').style.display = 'none';
-  document.getElementById('success-msg').style.display = 'block';
-}
+document.querySelectorAll('form[data-form]').forEach(f=>f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const b=f.querySelector('button'),err=f.querySelector('.err'),t=b.textContent,kind=f.dataset.form;
+  b.disabled=true;b.textContent='Sending...';err.hidden=true;
+  try{
+    const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+    if(!r.ok)throw 0;
+    const d=document.getElementById('done-'+kind);
+    f.hidden=true;const n=f.parentElement.querySelector('.note');if(n)n.hidden=true;
+    d.hidden=false;d.focus();
+    gtag('event','generate_lead',{form:kind});
+  }catch(_){b.disabled=false;b.textContent=t;err.textContent='That did not go through. Check your connection and try again.';err.hidden=false}
+}));
 </script>
 </body>
 </html>
